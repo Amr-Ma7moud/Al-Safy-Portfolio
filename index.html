@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alsafy Hamed | Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Alsafy Hamed - Software Developer specializing in Python, C/C++, and modern technologies. Computer Science student at E-JUST.">
+    <meta name="keywords" content="Software Developer, Python, C/C++, JavaScript, E-JUST, Portfolio">
+    <meta name="author" content="Alsafy Hamed">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Alsafy Hamed | Software Developer">
+    <meta property="og:description"
+        content="Portfolio of Alsafy Hamed - Software Developer and Computer Science student at E-JUST">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alsafyhamed.dev">
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <!-- 3D Background -->
+    <div id="three-bg" class="hero-bg"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Alsafy Hamed</a>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Alsafy <span class="gradient-text">Hamed</span></h1>
+                <div class="typewriter">
+                    <span class="typewriter-text" id="typewriter">Software Developer</span>
+                </div>
+                <p>Computer Science and Information Technology student at Egypt-Japan University of Science and
+                    Technology with a passion for creating innovative software solutions and solving complex problems
+                    through code. Solved 40 problems on Codeforces.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn">
+                        <i class="fas fa-code"></i>
+                        View My Work
+                    </a>
+                    <a href="mailto:safyhamedelsmalousy@gmail.com" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i>
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-orb">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div class="skill-name">Python</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="skill-name">C/C++</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <div class="skill-name">JavaScript</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <div class="skill-name">HTML/CSS</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Concepts & Methodologies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fas fa-object-group"></i>
+                            </div>
+                            <div class="skill-name">OOP</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fas fa-sitemap"></i>
+                            </div>
+                            <div class="skill-name">SDLC</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <div class="skill-name">Agile</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="skill-name">Algorithms</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <div class="skill-name">Git</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="skill-name">GitHub</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fas fa-terminal"></i>
+                            </div>
+                            <div class="skill-name">Linux</div>
+                        </div>
+                        <div class="skill-item glass">
+                            <div class="skill-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <div class="skill-name">Google Cloud</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-front glass">
+                        <div class="project-image">
+                            <i class="fab fa-discord"></i>
+                        </div>
+                        <h3>Python Discord Chat Bot</h3>
+                        <p>Modular Discord bot with interactive features</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Discord API</span>
+                            <span class="tech-tag">Modular Design</span>
+                        </div>
+                        <p><small>Click to see details</small></p>
+                    </div>
+                    <div class="project-back glass">
+                        <div>
+                            <h3>Python Discord Chat Bot</h3>
+                            <p>Developed a Python-based chat bot to enhance programming skills and understand user
+                                interaction in software. Applied modular design for maintainable and scalable code for
+                                reliability in diverse server environments.</p>
+                            <p>Integrated functionalities such as message handling and user command processing to
+                                enhance server interactions. Designed to engage users through automated responses and
+                                customizable commands.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Discord API</span>
+                                <span class="tech-tag">Modular Design</span>
+                                <span class="tech-tag">Message Handling</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn" data-link-type="github">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                            <a href="#" class="btn btn-outline" data-link-type="demo">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-front glass">
+                        <div class="project-image">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3>Task Manager with GUI</h3>
+                        <p>Cross-platform desktop application</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Electron</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">IPC</span>
+                        </div>
+                        <p><small>Click to see details</small></p>
+                    </div>
+                    <div class="project-back glass">
+                        <div>
+                            <h3>Task Manager with GUI</h3>
+                            <p>Developed a cross-platform task manager desktop application using Electron for the
+                                front-end and Python for the back-end. Implemented task creation, editing, deletion, and
+                                filtering functionalities with real-time UI updates.</p>
+                            <p>Designed a responsive user interface for a seamless user experience. Utilized
+                                inter-process communication (IPC) between frontend and backend to ensure efficient
+                                performance and data handling.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Electron</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">IPC</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn" data-link-type="github">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                            <a href="#" class="btn btn-outline" data-link-type="demo">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-front glass">
+                        <div class="project-image">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <h3>E-commerce Sales Management</h3>
+                        <p>Multi-platform sales and inventory system</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Amazon</span>
+                            <span class="tech-tag">Jumia</span>
+                            <span class="tech-tag">Homzmart</span>
+                        </div>
+                        <p><small>Click to see details</small></p>
+                    </div>
+                    <div class="project-back glass">
+                        <div>
+                            <h3>E-commerce Sales Management</h3>
+                            <p>Managed product listings, pricing strategies, and promotions across Amazon, Jumia, and
+                                Homzmart platforms. Coordinated inventory control and logistics to maintain optimal
+                                stock levels and reduce stockouts.</p>
+                            <p>Implemented advertising campaigns and promotional strategies that increased monthly
+                                sales. Created new product listings on Amazon for newly purchased items and registered
+                                new brands under the company's account when not previously available.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">E-commerce</span>
+                                <span class="tech-tag">Inventory Management</span>
+                                <span class="tech-tag">Sales Strategy</span>
+                                <span class="tech-tag">Brand Registration</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn" data-link-type="results">
+                                <i class="fas fa-chart-line"></i>
+                                View Results
+                            </a>
+                            <a href="#" class="btn btn-outline" data-link-type="case-study">
+                                <i class="fas fa-external-link-alt"></i>
+                                Case Study
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/AlsafyHamed" class="social-link" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:safyhamedelsmalousy@gmail.com" class="social-link" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Codeforces">
+                    <i class="fas fa-code"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <p class="copyright">&copy; 2024 Alsafy Hamed. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for unavailable links -->
+    <div id="linkModal" class="modal">
+        <div class="modal-content glass">
+            <span class="modal-close">&times;</span>
+            <h3 id="modalTitle">Link Not Available</h3>
+            <p id="modalMessage">This link is not currently available. Please check back later or contact me for more
+                information.</p>
+            <button class="btn" id="modalCloseBtn">Close</button>
+        </div>
+    </div>
+
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
